@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="抖音 二维码占位">
+  <rect width="240" height="240" fill="#F7F4EC"/>
+  <g fill="#151515">
+    <path d="M16 16h56v56h-56z M26 26v36h36v-36z M36 36h16v16h-16z" fill-rule="evenodd"/>
+    <path d="M168 16h56v56h-56z M178 26v36h36v-36z M188 36h16v16h-16z" fill-rule="evenodd"/>
+    <path d="M16 168h56v56h-56z M26 178v36h36v-36z M36 188h16v16h-16z" fill-rule="evenodd"/>
+  </g>
+  <g fill="#151515" opacity=".85">
+    <rect x="92" y="24" width="10" height="10"/><rect x="112" y="16" width="10" height="10"/><rect x="132" y="32" width="10" height="10"/>
+    <rect x="92" y="48" width="10" height="10"/><rect x="120" y="48" width="10" height="10"/><rect x="144" y="48" width="10" height="10"/>
+    <rect x="100" y="72" width="10" height="10"/><rect x="128" y="72" width="10" height="10"/>
+    <rect x="24" y="92" width="10" height="10"/><rect x="48" y="92" width="10" height="10"/><rect x="72" y="92" width="10" height="10"/>
+    <rect x="156" y="92" width="10" height="10"/><rect x="180" y="92" width="10" height="10"/><rect x="204" y="92" width="10" height="10"/>
+    <rect x="24" y="116" width="10" height="10"/><rect x="56" y="116" width="10" height="10"/><rect x="80" y="116" width="10" height="10"/>
+    <rect x="156" y="116" width="10" height="10"/><rect x="188" y="116" width="10" height="10"/>
+    <rect x="32" y="140" width="10" height="10"/><rect x="56" y="140" width="10" height="10"/><rect x="92" y="140" width="10" height="10"/>
+    <rect x="120" y="140" width="10" height="10"/><rect x="156" y="140" width="10" height="10"/><rect x="196" y="140" width="10" height="10"/>
+    <rect x="92" y="164" width="10" height="10"/><rect x="120" y="164" width="10" height="10"/><rect x="144" y="164" width="10" height="10"/><rect x="180" y="164" width="10" height="10"/>
+    <rect x="92" y="188" width="10" height="10"/><rect x="116" y="188" width="10" height="10"/><rect x="160" y="188" width="10" height="10"/><rect x="192" y="188" width="10" height="10"/>
+  </g>
+  <rect x="80" y="100" width="80" height="34" rx="5" fill="#F2F0E9" stroke="#151515" stroke-width="1.5"/>
+  <text x="120" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#151515">抖音 二维码</text>
+  <text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8B877B">PLACEHOLDER · 待替换</text>
+</svg>

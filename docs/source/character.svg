@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="戴帽子的卡通形象">
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1.8" cy="1.8" r="1.05" fill="#151515" opacity=".5"/>
+    </pattern>
+    <pattern id="dotsSoft" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#151515" opacity=".28"/>
+    </pattern>
+    <style>
+      .ink { fill: none; stroke: #151515; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .eye { transform-box: fill-box; transform-origin: center; animation: blink 6.5s infinite; }
+      @keyframes blink { 0%, 46%, 50%, 100% { transform: scaleY(1); } 47.5%, 48.5% { transform: scaleY(.06); } }
+      .wave { transform-box: fill-box; transform-origin: 8% 88%; animation: wave 5.2s ease-in-out infinite; }
+      @keyframes wave { 0%, 72%, 100% { transform: rotate(0deg); } 78% { transform: rotate(-8deg); } 84% { transform: rotate(5deg); } 90% { transform: rotate(-3deg); } }
+      .cursor { animation: cursor 1.2s steps(2, end) infinite; }
+      @keyframes cursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .spark { animation: spark 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .spark:nth-of-type(2) { animation-delay: .8s; }
+      .spark:nth-of-type(3) { animation-delay: 1.6s; }
+      @keyframes spark { 0%, 68%, 100% { transform: scale(1); opacity: .9; } 80% { transform: scale(1.45); opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="300" cy="872" rx="146" ry="13" fill="#151515" opacity=".10"/>
+
+  <!-- floating terminal card -->
+  <g transform="rotate(-5 104 664)">
+    <rect x="12" y="600" width="188" height="144" rx="12" fill="#151515" opacity=".08" transform="translate(4 8)"/>
+    <rect x="12" y="600" width="188" height="144" rx="12" fill="#F7F4EC" stroke="#151515" stroke-width="3"/>
+    <path d="M12 628 h188" stroke="#151515" stroke-width="2" opacity=".5"/>
+    <circle cx="30" cy="616" r="3.6" fill="#151515" opacity=".55"/>
+    <circle cx="43" cy="616" r="3.6" fill="#151515" opacity=".35"/>
+    <circle cx="56" cy="616" r="3.6" fill="#151515" opacity=".2"/>
+    <rect x="30" y="646" width="84" height="7" rx="3.5" fill="#151515" opacity=".55"/>
+    <rect x="30" y="664" width="118" height="7" rx="3.5" fill="#151515" opacity=".28"/>
+    <rect x="30" y="682" width="66" height="7" rx="3.5" fill="#151515" opacity=".45"/>
+    <rect x="30" y="704" width="9" height="13" rx="2" fill="#FF4A1C" class="cursor"/>
+    <rect x="46" y="706" width="70" height="8" rx="4" fill="#151515" opacity=".22"/>
+  </g>
+
+  <!-- legs -->
+  <path d="M262 688 L258 822" stroke="#151515" stroke-width="54" stroke-linecap="round"/>
+  <path d="M262 688 L258 822" stroke="#F3D9C3" stroke-width="44" stroke-linecap="round"/>
+  <path d="M338 688 L342 822" stroke="#151515" stroke-width="54" stroke-linecap="round"/>
+  <path d="M338 688 L342 822" stroke="#F3D9C3" stroke-width="44" stroke-linecap="round"/>
+  <!-- socks -->
+  <path d="M240 800 h36" stroke="#F7F4EC" stroke-width="14" stroke-linecap="round"/>
+  <path d="M324 800 h36" stroke="#F7F4EC" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- sneakers -->
+  <g>
+    <path d="M230 818 C230 806 242 800 256 800 L284 800 C290 800 294 804 294 810 L294 836 C294 846 286 852 274 852 L246 852 C236 852 230 844 230 836 Z" fill="#F2AA00" stroke="#151515" stroke-width="3"/>
+    <path d="M230 834 h64" stroke="#151515" stroke-width="3"/>
+    <path d="M244 816 h32" stroke="#151515" stroke-width="2" opacity=".45"/>
+    <path d="M308 818 C308 806 320 800 334 800 L362 800 C368 800 372 804 372 810 L372 836 C372 846 364 852 352 852 L324 852 C314 852 308 844 308 836 Z" fill="#F2AA00" stroke="#151515" stroke-width="3"/>
+    <path d="M308 834 h64" stroke="#151515" stroke-width="3"/>
+    <path d="M322 816 h32" stroke="#151515" stroke-width="2" opacity=".45"/>
+  </g>
+
+  <!-- shorts -->
+  <path d="M226 672 h148 v52 c0 10 -8 16 -20 16 h-44 c-8 0 -12 -4 -14 -12 l-2 -12 l-2 12 c-2 8 -6 12 -14 12 h-32 c-12 0 -20 -6 -20 -16 Z" fill="#2E2A26" stroke="#151515" stroke-width="3"/>
+  <path d="M300 678 v38" stroke="#151515" stroke-width="3" opacity=".55"/>
+
+  <!-- hoodie body -->
+  <path d="M300 470 c-36 0 -68 12 -88 32 c-16 17 -22 48 -24 90 c-3 44 0 80 4 98 h216 c4 -18 7 -54 4 -98 c-2 -42 -8 -73 -24 -90 c-20 -20 -52 -32 -88 -32 Z" fill="#EFE7D6" stroke="#151515" stroke-width="3"/>
+  <!-- hood -->
+  <path d="M238 490 c16 30 36 42 62 42 c26 0 46 -12 62 -42" fill="none" stroke="#151515" stroke-width="2" opacity=".4"/>
+  <!-- pocket -->
+  <path d="M240 618 h120 c6 0 10 4 10 10 v44 h-140 v-44 c0 -6 4 -10 10 -10 Z" fill="#E4DAC6" stroke="#151515" stroke-width="3"/>
+  <!-- drawstrings -->
+  <path d="M282 512 l-4 44" stroke="#151515" stroke-width="3"/>
+  <path d="M318 512 l4 44" stroke="#151515" stroke-width="3"/>
+  <circle cx="278" cy="560" r="4" fill="#151515"/>
+  <circle cx="322" cy="560" r="4" fill="#151515"/>
+  <!-- small print on chest -->
+  <rect x="286" y="580" width="28" height="6" rx="3" fill="#FF4A1C" opacity=".9"/>
+  <path d="M286 592 h18" stroke="#151515" stroke-width="2" opacity=".35"/>
+  <!-- halftone shadow on hoodie -->
+  <path d="M196 600 c0 34 1 62 4 82 h30 c-4 -30 -6 -56 -5 -82 Z" fill="url(#dotsSoft)"/>
+  <path d="M404 600 c0 34 -1 62 -4 82 h-30 c4 -30 6 -56 5 -82 Z" fill="url(#dotsSoft)"/>
+
+  <!-- left arm (in pocket) -->
+  <path d="M208 522 C186 552 180 592 184 620" stroke="#151515" stroke-width="48" stroke-linecap="round"/>
+  <path d="M208 522 C186 552 180 592 184 620" stroke="#EFE7D6" stroke-width="38" stroke-linecap="round"/>
+  <circle cx="184" cy="640" r="22" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+  <path d="M170 636 q8 8 18 4" fill="none" stroke="#151515" stroke-width="2" opacity=".45"/>
+
+  <!-- waving arm -->
+  <g class="wave">
+    <path d="M388 520 C430 500 462 462 484 420" stroke="#151515" stroke-width="48" stroke-linecap="round"/>
+    <path d="M388 520 C430 500 462 462 484 420" stroke="#EFE7D6" stroke-width="38" stroke-linecap="round"/>
+    <path d="M470 414 c8 -10 18 -12 24 -4" stroke="#151515" stroke-width="3" fill="none"/>
+    <circle cx="496" cy="392" r="26" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+    <path d="M480 376 c-6 -10 2 -20 12 -18" fill="none" stroke="#151515" stroke-width="3"/>
+    <path d="M510 370 c10 -4 18 4 16 14" fill="none" stroke="#151515" stroke-width="3"/>
+  </g>
+
+  <!-- neck -->
+  <path d="M278 432 h44 v42 h-44 Z" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+  <path d="M278 462 h44" stroke="#151515" stroke-width="2" opacity=".22"/>
+  <path d="M262 486 c24 -16 52 -16 76 0" fill="none" stroke="#151515" stroke-width="3" opacity=".5"/>
+
+  <!-- ears + earrings -->
+  <ellipse cx="158" cy="336" rx="20" ry="30" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+  <ellipse cx="442" cy="336" rx="20" ry="30" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+  <path d="M152 338 q6 8 12 2" fill="none" stroke="#151515" stroke-width="2" opacity=".45"/>
+  <path d="M448 338 q-6 8 -12 2" fill="none" stroke="#151515" stroke-width="2" opacity=".45"/>
+  <path d="M158 362 l4 10 l11 1 l-8 8 l2 11 l-9 -6 l-9 6 l2 -11 l-8 -8 l11 -1 Z" fill="#F2AA00" stroke="#151515" stroke-width="2"/>
+  <path d="M442 362 l4 10 l11 1 l-8 8 l2 11 l-9 -6 l-9 6 l2 -11 l-8 -8 l11 -1 Z" fill="#F2AA00" stroke="#151515" stroke-width="2"/>
+
+  <!-- head -->
+  <ellipse cx="300" cy="310" rx="148" ry="152" fill="#F3D9C3" stroke="#151515" stroke-width="3"/>
+
+  <!-- hair -->
+  <g fill="#4A3428" stroke="#151515" stroke-width="2.5">
+    <path d="M166 306 c-16 -32 -8 -60 10 -74 c24 -18 24 8 18 24 c-6 16 -10 32 -8 50 Z"/>
+    <path d="M434 306 c16 -32 8 -60 -10 -74 c-24 -18 -24 8 -18 24 c6 16 10 32 8 50 Z"/>
+    <path d="M214 236 c-8 34 6 62 26 74 c14 8 26 -2 22 -16 c-6 -20 -8 -38 -4 -58 Z"/>
+    <path d="M386 236 c8 34 -6 62 -26 74 c-14 8 -26 -2 -22 -16 c6 -20 8 -38 4 -58 Z"/>
+    <path d="M240 214 c10 26 28 34 46 26 c18 8 36 0 46 -26 c-20 -18 -72 -18 -92 0 Z"/>
+    <path d="M262 246 c8 20 20 28 34 24 c10 6 22 2 28 -10 c-18 -14 -44 -18 -62 -14 Z"/>
+  </g>
+
+  <!-- freckles + blush -->
+  <g fill="#151515" opacity=".42">
+    <circle cx="226" cy="368" r="2"/><circle cx="238" cy="378" r="1.6"/><circle cx="250" cy="366" r="1.8"/>
+    <circle cx="262" cy="380" r="1.5"/><circle cx="374" cy="368" r="2"/><circle cx="362" cy="378" r="1.6"/>
+    <circle cx="350" cy="366" r="1.8"/><circle cx="338" cy="380" r="1.5"/>
+  </g>
+  <ellipse cx="238" cy="392" rx="26" ry="14" fill="url(#dotsSoft)"/>
+  <ellipse cx="362" cy="392" rx="26" ry="14" fill="url(#dotsSoft)"/>
+
+  <!-- eyes -->
+  <g>
+    <g class="eye">
+      <ellipse cx="250" cy="318" rx="31" ry="35" fill="#FFFFFF" stroke="#151515" stroke-width="3"/>
+      <circle cx="254" cy="320" r="18" fill="#5A3A26"/>
+      <circle cx="254" cy="320" r="8" fill="#151515"/>
+      <circle cx="246" cy="310" r="6" fill="#FFFFFF"/>
+      <circle cx="262" cy="330" r="3" fill="#FFFFFF" opacity=".8"/>
+    </g>
+    <g class="eye">
+      <ellipse cx="350" cy="318" rx="31" ry="35" fill="#FFFFFF" stroke="#151515" stroke-width="3"/>
+      <circle cx="346" cy="320" r="18" fill="#5A3A26"/>
+      <circle cx="346" cy="320" r="8" fill="#151515"/>
+      <circle cx="338" cy="310" r="6" fill="#FFFFFF"/>
+      <circle cx="354" cy="330" r="3" fill="#FFFFFF" opacity=".8"/>
+    </g>
+  </g>
+
+  <!-- brows -->
+  <path d="M218 262 q32 -18 64 -2" fill="none" stroke="#151515" stroke-width="7" stroke-linecap="round"/>
+  <path d="M318 260 q32 -16 64 2" fill="none" stroke="#151515" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- nose + mouth -->
+  <path d="M300 356 q-8 12 2 16 q6 2 8 -4" fill="none" stroke="#151515" stroke-width="3" stroke-linecap="round"/>
+  <path d="M264 400 q36 34 72 0" fill="none" stroke="#151515" stroke-width="4" stroke-linecap="round"/>
+  <path d="M274 404 q26 20 52 0 q-26 12 -52 0 Z" fill="#C4635B" opacity=".5"/>
+
+  <!-- cap -->
+  <g>
+    <path d="M168 218 C168 140 226 96 300 96 C374 96 432 140 432 218 C432 240 410 248 382 246 L218 246 C190 248 168 240 168 218 Z" fill="#232A3A" stroke="#151515" stroke-width="3.5"/>
+    <path d="M200 176 C220 150 260 138 300 138 C340 138 380 150 400 176" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".16"/>
+    <path d="M150 226 C210 200 390 200 452 226 C462 238 452 252 436 254 C380 238 220 238 164 254 C148 252 140 238 150 226 Z" fill="#1B2130" stroke="#151515" stroke-width="3.5"/>
+    <path d="M170 240 C240 226 360 226 430 240" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".12"/>
+    <circle cx="300" cy="104" r="7" fill="#232A3A" stroke="#151515" stroke-width="3"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#F2AA00" stroke="#151515" stroke-width="2">
+    <path class="spark" d="M540 300 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4 Z"/>
+    <path class="spark" d="M500 252 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 Z"/>
+    <path class="spark" d="M556 356 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="微信二维码占位">
+  <rect width="240" height="240" fill="#F7F4EC"/>
+  <g fill="#151515">
+    <path d="M16 16h56v56h-56z M26 26v36h36v-36z M36 36h16v16h-16z" fill-rule="evenodd"/>
+    <path d="M168 16h56v56h-56z M178 26v36h36v-36z M188 36h16v16h-16z" fill-rule="evenodd"/>
+    <path d="M16 168h56v56h-56z M26 178v36h36v-36z M36 188h16v16h-16z" fill-rule="evenodd"/>
+  </g>
+  <g fill="#151515" opacity=".85">
+    <rect x="96" y="28" width="10" height="10"/><rect x="116" y="20" width="10" height="10"/><rect x="136" y="36" width="10" height="10"/>
+    <rect x="96" y="52" width="10" height="10"/><rect x="124" y="52" width="10" height="10"/><rect x="148" y="52" width="10" height="10"/>
+    <rect x="104" y="76" width="10" height="10"/><rect x="132" y="76" width="10" height="10"/>
+    <rect x="28" y="96" width="10" height="10"/><rect x="52" y="96" width="10" height="10"/><rect x="76" y="96" width="10" height="10"/>
+    <rect x="100" y="96" width="40" height="40" opacity=".12"/>
+    <rect x="156" y="96" width="10" height="10"/><rect x="180" y="96" width="10" height="10"/><rect x="204" y="96" width="10" height="10"/>
+    <rect x="28" y="120" width="10" height="10"/><rect x="60" y="120" width="10" height="10"/><rect x="84" y="120" width="10" height="10"/>
+    <rect x="156" y="120" width="10" height="10"/><rect x="188" y="120" width="10" height="10"/>
+    <rect x="36" y="144" width="10" height="10"/><rect x="60" y="144" width="10" height="10"/><rect x="96" y="144" width="10" height="10"/>
+    <rect x="120" y="144" width="10" height="10"/><rect x="156" y="144" width="10" height="10"/><rect x="196" y="144" width="10" height="10"/>
+    <rect x="96" y="168" width="10" height="10"/><rect x="124" y="168" width="10" height="10"/><rect x="148" y="168" width="10" height="10"/><rect x="180" y="168" width="10" height="10"/>
+    <rect x="96" y="192" width="10" height="10"/><rect x="120" y="192" width="10" height="10"/><rect x="164" y="192" width="10" height="10"/><rect x="196" y="192" width="10" height="10"/>
+  </g>
+  <rect x="88" y="102" width="64" height="28" rx="4" fill="#F2F0E9" stroke="#151515" stroke-width="1.5"/>
+  <text x="120" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#151515">微信二维码</text>
+  <text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8B877B">PLACEHOLDER · 待更换</text>
+</svg>

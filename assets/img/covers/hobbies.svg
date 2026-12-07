@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="900" viewBox="0 0 700 900" role="img">
+  <rect width="700" height="900" fill="#F2F0E9"/>
+  <g stroke="#D8D4C6" stroke-width="1" stroke-opacity="0.45">
+    <line x1="50" y1="0" x2="50" y2="900"/><line x1="100" y1="0" x2="100" y2="900"/><line x1="150" y1="0" x2="150" y2="900"/><line x1="200" y1="0" x2="200" y2="900"/><line x1="250" y1="0" x2="250" y2="900"/><line x1="300" y1="0" x2="300" y2="900"/><line x1="350" y1="0" x2="350" y2="900"/><line x1="400" y1="0" x2="400" y2="900"/><line x1="450" y1="0" x2="450" y2="900"/><line x1="500" y1="0" x2="500" y2="900"/><line x1="550" y1="0" x2="550" y2="900"/><line x1="600" y1="0" x2="600" y2="900"/><line x1="650" y1="0" x2="650" y2="900"/>
+    <line x1="0" y1="50" x2="700" y2="50"/><line x1="0" y1="100" x2="700" y2="100"/><line x1="0" y1="150" x2="700" y2="150"/><line x1="0" y1="200" x2="700" y2="200"/><line x1="0" y1="250" x2="700" y2="250"/><line x1="0" y1="300" x2="700" y2="300"/><line x1="0" y1="350" x2="700" y2="350"/><line x1="0" y1="400" x2="700" y2="400"/><line x1="0" y1="450" x2="700" y2="450"/><line x1="0" y1="500" x2="700" y2="500"/><line x1="0" y1="550" x2="700" y2="550"/><line x1="0" y1="600" x2="700" y2="600"/><line x1="0" y1="650" x2="700" y2="650"/><line x1="0" y1="700" x2="700" y2="700"/><line x1="0" y1="750" x2="700" y2="750"/><line x1="0" y1="800" x2="700" y2="800"/><line x1="0" y1="850" x2="700" y2="850"/>
+  </g>
+  <!-- camera aperture -->
+  <g fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="350" cy="360" r="168"/>
+    <circle cx="350" cy="360" r="62"/>
+    <path d="M350 192 L350 298"/>
+    <path d="M495 276 L404 329"/>
+    <path d="M495 444 L404 391"/>
+    <path d="M350 528 L350 422"/>
+    <path d="M205 444 L296 391"/>
+    <path d="M205 276 L296 329"/>
+  </g>
+  <circle cx="350" cy="360" r="10" fill="#F2AA00"/>
+  <!-- waveform -->
+  <path d="M90 620 C130 596 158 644 198 620 S266 596 306 620 S374 644 414 620 S482 596 522 620 S590 644 630 620" fill="none" stroke="#FF4A1C" stroke-width="2" stroke-linecap="round"/>
+  <!-- film strip -->
+  <g fill="none" stroke="#151515" stroke-width="1.6">
+    <rect x="120" y="672" width="460" height="84" rx="4"/>
+    <line x1="120" y1="692" x2="580" y2="692"/>
+    <line x1="120" y1="736" x2="580" y2="736"/>
+  </g>
+  <g fill="#151515" fill-opacity="0.75">
+    <rect x="136" y="678" width="14" height="9"/><rect x="166" y="678" width="14" height="9"/><rect x="196" y="678" width="14" height="9"/><rect x="226" y="678" width="14" height="9"/><rect x="256" y="678" width="14" height="9"/><rect x="286" y="678" width="14" height="9"/><rect x="316" y="678" width="14" height="9"/><rect x="346" y="678" width="14" height="9"/><rect x="376" y="678" width="14" height="9"/><rect x="406" y="678" width="14" height="9"/><rect x="436" y="678" width="14" height="9"/><rect x="466" y="678" width="14" height="9"/><rect x="496" y="678" width="14" height="9"/><rect x="526" y="678" width="14" height="9"/><rect x="556" y="678" width="14" height="9"/>
+    <rect x="136" y="741" width="14" height="9"/><rect x="166" y="741" width="14" height="9"/><rect x="196" y="741" width="14" height="9"/><rect x="226" y="741" width="14" height="9"/><rect x="256" y="741" width="14" height="9"/><rect x="286" y="741" width="14" height="9"/><rect x="316" y="741" width="14" height="9"/><rect x="346" y="741" width="14" height="9"/><rect x="376" y="741" width="14" height="9"/><rect x="406" y="741" width="14" height="9"/><rect x="436" y="741" width="14" height="9"/><rect x="466" y="741" width="14" height="9"/><rect x="496" y="741" width="14" height="9"/><rect x="526" y="741" width="14" height="9"/><rect x="556" y="741" width="14" height="9"/>
+  </g>
+  <!-- book -->
+  <g fill="none" stroke="#2B6BF3" stroke-width="2" stroke-linejoin="round">
+    <path d="M206 802 L206 752 L350 766 L494 752 L494 802 L350 816 Z"/>
+    <path d="M350 766 L350 816"/>
+  </g>
+  <text x="50" y="856" font-family="'IBM Plex Mono','Courier New',monospace" font-size="12" letter-spacing=".16em" fill="#8B877B">OFF-SCREEN / HOBBIES</text>
+  <text x="650" y="856" text-anchor="end" font-family="'IBM Plex Mono','Courier New',monospace" font-size="12" letter-spacing=".16em" fill="#8B877B">04</text>
+</svg>
