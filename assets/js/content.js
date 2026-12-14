@@ -423,7 +423,7 @@ window.SITE = {
     { name: "摄影", en: "PHOTOGRAPHY", text: "随手拍城市、光影和朋友，正在把散落的照片整理成一面影像墙。" },
     { name: "音乐", en: "MUSIC", text: "写代码时的背景音：后摇、City Pop 和一些老歌。" },
     { name: "阅读", en: "READING", text: "技术书之外读科幻和历史，书单还在慢慢补。" },
-    { name: "跑步", en: "RUNNING", text: "用 5–10 公里把脑子清空，配速随缘。" },
+    { name: "健身", en: "FITNESS", text: "写代码之余，喜欢去健身，出出汗，换换脑子。" },
   ],
 
   /* 学校与科研页的高亮 */

@@ -23,7 +23,7 @@ python -m http.server 8174 --bind 127.0.0.1
 | `projects.html`、`project.html?id=kwai` | 分类筛选、桌面悬停预览、项目正文和下一个项目 |
 | `research.html` | 学校、院系、论文、专利、RL4EQ 与课程 |
 | `writing.html`、`article.html?id=first-blog` | 博客列表、草稿状态和正文。旧地址 `notes.html` 自动跳转。 |
-| `hobbies.html` | 摄影、音乐、阅读、跑步和影像墙说明 |
+| `hobbies.html` | 摄影、音乐、阅读、健身和影像墙说明 |
 | `about.html` | 个人照片、教育、技能、荣誉、文章与联系入口 |
 | `404.html` | 带返回首页链接的错误页，使用根目录资源路径 |
 
@@ -36,7 +36,7 @@ python -m http.server 8174 --bind 127.0.0.1
 - `nav` 保存导航地址。首页 `cards` 用同一个栏目 ID 匹配链接与插画。
 - `education` 按时间正序排列。`experience` 按时间倒序排列，`project` 字段与对应的 `projects[].id` 一致。保留旧项目 ID 可以让已有链接继续工作。
 - `articles` 中的 `body` 是正文段落数组。数组为空时，列表只展示写作计划或草稿。首篇博客已收录，其余三篇仍待完成。
-- `hobbies` 中的四条文字沿用旧版示例，影像墙尚无个人作品。后续可直接替换为真实内容。
+- `hobbies` 中的摄影、音乐和阅读沿用旧版示例，影像墙尚无个人作品。后续可直接替换为真实内容。
 - 联系面板沿用原站公开的电话、邮箱和 GitHub。`socials` 中标记为 `placeholder` 的条目不显示。要恢复微信入口，先更换二维码，再去掉占位标记。其他平台也需先配置有效网址。
 - 每次发布时让 `meta.version` 和 [release.json](release.json) 一致。首页检测到版本不同时会提示刷新。
 - 本地记录最近 80 条交互事件，默认的 `analytics.endpoint` 为空，不向外部服务上报。

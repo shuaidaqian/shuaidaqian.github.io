@@ -90,7 +90,7 @@
 | 01 实习与项目 | `work.html` | 快手 / 神州数码两段实习 + 5 个项目入口（详情 `project.html`，全量 `projects.html`） |
 | 02 学校与科研 | `research.html` | CCF T1 一作论文、国家级发明专利、RL4EQ、课程训练 |
 | 03 关于我 | `about.html` | 简介、教育、技能、荣誉、文章（`writing.html` / `article.html`） |
-| 04 兴趣爱好 | `hobbies.html` | 摄影 / 音乐 / 阅读 / 跑步 + 影像墙占位 |
+| 04 兴趣爱好 | `hobbies.html` | 摄影 / 音乐 / 阅读 / 健身 + 影像墙占位 |
 
 - 首页 4 张模块卡、开场转盘、导航同步为 4 个模块。
 - 旧「笔记」页改为 `writing.html`（文章列表），`notes.html` 自动跳转；旧的 `第一次博客尝试` 已迁移进 `article.html`。
