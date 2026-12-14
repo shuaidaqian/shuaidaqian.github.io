@@ -1,6 +1,5 @@
 /* ==========================================================================
-   content.js — 这座网站唯一的“内容源”。
-   改完这个文件，刷新页面即可。所有页面的文案、项目、时间线都来自这里。
+   content.js 保存个人资料、项目、文章与首页文案。各栏目导语在对应 HTML 中。
 
    信息依据：李诚谦（帅大谦）2026 版简历 + 个人补充。
    ⚠️ 上线前请核对：手机号是否公开、项目指标是否可公开、教育时间是否准确。
@@ -18,29 +17,25 @@ window.SITE = {
     github: "https://github.com/shuaidaqian",
     location: "北京 · 中国",
     year: "2026",
-    version: "2026.12.04",
+    version: "2026.12.14",
     title: "帅大谦 · 李诚谦 | AI Agent 工程",
     description:
       "帅大谦（李诚谦）的个人网站：Agent 工程、大模型应用、通信与强化学习。北京邮电大学通信工程硕士，2027 届。",
   },
 
   nav: [
-    { label: "首页", href: "index.html" },
+    { id: "home", label: "首页", href: "index.html" },
+    { id: "work", label: "项目", href: "work.html" },
+    { id: "research", label: "科研", href: "research.html" },
+    { id: "writing", label: "文章", href: "writing.html" },
+    { id: "hobbies", label: "生活", href: "hobbies.html" },
+    { id: "about", label: "关于我", href: "about.html" },
   ],
 
-  marquee: {
-    line1: ["SIGNAL", "LANGUAGE", "AGENT", "SYSTEM"],
-    line2: ["I AM LI CHENGQIAN"],
-    colors: ["#FF4A1C", "#2B6BF3", "#0FA36B", "#F2AA00"],
-  },
-
   hero: {
-    greeting: "你好，这里是",
-    name: "帅大谦",
-    line: "在信号与语言之间做 AI",
-    sub: "AGENT 工程 · 大模型应用 · 通信 × AI",
-    primary: { label: "联系我", href: "#contact" },
-    secondary: { label: "实习与项目", href: "work.html" },
+    greeting: "你好，我是",
+    signature: "Li Chengqian",
+    bio: "北京邮电大学 · 通信工程硕士",
   },
 
   /* 点击首页人像时冒出来的句子（改这里即可） */
@@ -48,50 +43,14 @@ window.SITE = {
     phrases: ["在写 Agent", "别卷了，先喝口水", "hi，是我", "今天也在调 prompt", "论文写完了吗？", "点我干嘛 :)"],
   },
 
-  /* 首页 4 张模块卡：实习与项目 / 学校与科研 / 关于我 / 兴趣爱好 */
+  /* 插画位置和颜色由栏目 id 决定，链接与顶部导航共用。 */
   cards: [
-    {
-      id: "work",
-      no: "01",
-      title: "实习与项目",
-      en: "WORK & PROJECTS",
-      cover: "assets/img/covers/engineering.svg",
-      accent: "#2B6BF3",
-      items: ["快手 · AI 选品助手", "神州数码 · Data Agent", "5 个项目详情"],
-      href: "work.html",
-    },
-    {
-      id: "research",
-      no: "02",
-      title: "学校与科研",
-      en: "SCHOOL & RESEARCH",
-      cover: "assets/img/covers/research.svg",
-      accent: "#FF4A1C",
-      items: ["CCF T1 一作论文", "国家级发明专利", "RL4EQ 信道均衡"],
-      href: "research.html",
-    },
-    {
-      id: "about",
-      no: "03",
-      title: "关于我",
-      en: "ABOUT",
-      cover: "assets/img/covers/about.svg",
-      accent: "#0FA36B",
-      items: ["简介与教育", "技能与荣誉", "博客与文章"],
-      href: "about.html",
-    },
-    {
-      id: "hobbies",
-      no: "04",
-      title: "兴趣爱好",
-      en: "OFF-SCREEN",
-      cover: "assets/img/covers/hobbies.svg",
-      accent: "#F2AA00",
-      items: ["摄影", "音乐", "阅读", "跑步"],
-      href: "hobbies.html",
-    },
+    { id: "work", title: "实习与项目", en: "Work" },
+    { id: "research", title: "学校与科研", en: "Research" },
+    { id: "writing", title: "博客与文章", en: "Writing" },
+    { id: "hobbies", title: "兴趣爱好", en: "Life" },
   ],
-  /* 首页底部时间线（4 个刻度，2 段教育经历） */
+
   education: [
     {
       school: "南京邮电大学",
@@ -110,13 +69,13 @@ window.SITE = {
       note: ["一作论文 CCF T1 录用", "一作国家级发明专利", "5G 通信、通信网理论、概率机器学习"],
     },
   ],
-  educationDates: ["2019.9", "2023.6", "2024.9", "2027.6"],
 
-  /* 实习经历（关于页） */
+  /* 实习与对应项目，按时间倒序排列。 */
   experience: [
     {
       period: "2026.07 — 2026.10",
       org: "快手科技",
+      project: "kwai",
       team: "KSIB-Tech · E-commerce Server",
       role: "AI 应用开发（实习）",
       summary: "巴西 Kwai 电商 AI 选品助手：数据查询 → 商品评分 → 选品分析。",
@@ -130,6 +89,7 @@ window.SITE = {
     {
       period: "2026.03 — 2026.05",
       org: "神州数码集团",
+      project: "data-agent",
       team: "AIBG · 数据智能 BU",
       role: "研发实习生",
       summary: "Semantic Layer 驱动的 NL→SQL Data Agent 原型（内部 PoC）。",
@@ -142,10 +102,10 @@ window.SITE = {
     },
   ],
 
-  /* 社交（没有链接的先标记 placeholder，按钮显示「待补充」） */
+  /* 社交（没有链接或真实二维码时标记 placeholder，不展示空入口） */
   socials: [
     { id: "github", label: "GitHub", href: "https://github.com/shuaidaqian", kind: "link", qr: "assets/img/qr/github.svg" },
-    { id: "wechat", label: "微信", href: "#", kind: "qr", qr: "assets/img/qr/wechat.svg" },
+    { id: "wechat", label: "微信", href: "#", kind: "qr", qr: "assets/img/qr/wechat.svg", placeholder: true },
     { id: "xiaohongshu", label: "小红书", href: "#", kind: "link", qr: "assets/img/qr/xiaohongshu.svg", placeholder: true },
     { id: "douyin", label: "抖音", href: "#", kind: "link", qr: "assets/img/qr/douyin.svg", placeholder: true },
     { id: "x", label: "X", href: "#", kind: "link", placeholder: true },
@@ -160,9 +120,6 @@ window.SITE = {
   contact: {
     title: "联系我",
     note: "欢迎聊 Agent 工程、校招机会与合作。",
-    email: "1007492159@qq.com",
-    phone: "13813912754",
-    github: "https://github.com/shuaidaqian",
   },
 
   /* 作品页筛选 */

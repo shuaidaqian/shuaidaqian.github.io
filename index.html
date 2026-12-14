@@ -5,17 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>帅大谦 · 李诚谦 | AI Agent 工程</title>
     <meta name="description" content="帅大谦（李诚谦）的个人网站：Agent 工程、大模型应用、通信与强化学习。北京邮电大学通信工程硕士，2027 届。" />
-    <meta name="theme-color" content="#f2f0e9" />
+    <meta name="theme-color" content="#fcfaf5" />
     <link rel="canonical" href="https://shuaidaqian.github.io/" />
     <meta property="og:image" content="https://shuaidaqian.github.io/assets/img/portrait-card.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="帅大谦 · 李诚谦 | AI Agent 工程" />
     <meta property="og:description" content="Agent 工程 · 大模型应用 · 通信 × AI。快手 / 神州数码实习，CCF T1 一作论文。" />
-    <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/noto-titles.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/caveat-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="assets/img/sun.svg" />
+    <link rel="preload" href="assets/img/stickers.webp" as="image" />
     <link rel="stylesheet" href="assets/css/site.css" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f2f0e9'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='34' font-weight='700' text-anchor='middle' fill='%23111'%3ES%3C/text%3E%3C/svg%3E" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -32,79 +33,67 @@
         "sameAs": ["https://github.com/shuaidaqian"]
       }
     </script>
+    <script defer src="assets/js/content.js"></script>
+    <script defer src="assets/js/app.js"></script>
   </head>
   <body data-page="home" id="top">
-    <div class="veil" aria-hidden="true">
-      <span class="veil__panel veil__panel--top"></span>
-      <span class="veil__panel veil__panel--bottom"></span>
-      <span class="veil__index"><i>01</i><span></span><i>02</i></span>
-    </div>
-
-    <div class="loader" id="loader" role="status" aria-label="正在载入">
-      <div class="loader__inner">
-        <div class="loader__film" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div class="loader__row"><span>CALIBRATING THE SIGNAL</span><span class="loader__count">000</span></div>
-        <div class="loader__track" aria-hidden="true"><span></span></div>
-      </div>
-    </div>
-
-    <section class="entry" id="entry" aria-label="片场开场">
-      <header class="entry__bar">
-        <span class="entry__brand">帅大谦 · 作品集</span>
-        <span class="entry__meta">PORTFOLIO / 2026</span>
-      </header>
-      <div class="entry__stage">
-        <div class="entry__ring" id="ring" aria-hidden="true"></div>
-        <button class="entry__cta" id="enterStudio" type="button" aria-label="进入片场，查看作品集">
-          <canvas class="entry__liquid" id="liquid" aria-hidden="true"></canvas>
-          <span class="entry__cta-label">进入片场</span>
-          <span class="entry__cta-arrow" aria-hidden="true">↘</span>
-        </button>
-        <p class="entry__hint">拖动转盘 · 选择一场</p>
-      </div>
-      <p class="entry__foot">SIGNAL / LANGUAGE / AGENT / SYSTEM</p>
-    </section>
-
-    <div class="stage" id="stage">
+    <div class="site">
       <header id="masthead"></header>
-
-      <div class="stage__top">
-        <nav class="cards" id="cards" aria-label="作品分类"></nav>
-      </div>
-
-      <div class="ticker">
-        <div class="marquee" id="marquee" aria-hidden="true"></div>
-      </div>
-
-      <div class="hero__mascot" id="mascot">
-      <div class="mascot__float">
-        <button class="mascot__btn" id="mascotBtn" type="button" aria-label="点一下我">
-          <img class="mascot__img" src="assets/img/portrait-sticker.webp" alt="帅大谦的个人形象" />
-        </button>
-      </div>
-      <span class="mascot__bubble" id="mascotBubble" role="status" aria-live="polite">hi!</span>
-      <span class="mascot__spark mascot__spark--a" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M12 1.5 14.2 9.8 22.5 12 14.2 14.2 12 22.5 9.8 14.2 1.5 12 9.8 9.8Z"/></svg>
-      </span>
-      <span class="mascot__spark mascot__spark--b" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M12 1.5 14.2 9.8 22.5 12 14.2 14.2 12 22.5 9.8 14.2 1.5 12 9.8 9.8Z"/></svg>
-      </span>
-      <svg class="mascot__arrow" viewBox="0 0 100 64" aria-hidden="true">
-        <path d="M4 58 C30 52 44 34 62 22" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round"/>
-        <path d="M52 20 L64 21 L57 31" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <main>
+        <section class="hero" aria-labelledby="name">
+          <div class="intro">
+            <p class="hello">
+              <span id="greeting">你好，我是</span>
+              <svg class="wave" viewBox="0 0 56 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 5q-6 2-7 9M15 8q-5 1-7 7m43 16q1 10-8 16m8-4-4 5" />
+                <path fill="#ffda62" d="M18 40 8 26c-3-5 2-8 5-4l6 7L9 13c-2-4 3-7 6-3l10 14-9-17c-2-4 4-6 6-2l10 16-6-13c-1-4 4-6 6-2l9 17c0-5 1-11 5-10 3 1 1 7 1 12 1 8-2 16-8 20-7 5-15 3-21-5Z"/>
+                <path d="M40 23c-6 0-13 6-10 13"/>
+              </svg>
+            </p>
+            <h1 id="name">
+              <span data-name>帅大谦</span>
+              <svg class="underline" viewBox="0 0 370 42" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M6 23Q102 5 348 6Q144 10 40 32Q210 9 363 25" fill="none" stroke="#ffda55" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <svg class="rays" viewBox="0 0 58 63" aria-hidden="true">
+                <path d="M6 30 14 5m10 33 23-21M31 54l22-3" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+            </h1>
+            <p class="tagline"><span id="tagline">在信号与语言之间做 AI</span>
+              <svg viewBox="0 0 73 34" aria-hidden="true"><path d="M2 18q9 1 11-6c6-20 10 38 16 11S37-4 41 14s6 22 11 4 6 1 19-1" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/></svg>
+            </p>
+            <div class="byline" id="byline"></div>
+          </div>
+          <div class="collage" id="mascot">
+            <img class="doodles" src="assets/img/doodles.svg" alt="" width="560" height="420" />
+            <button class="portrait" id="mascotBtn" type="button" aria-label="点一下帅大谦的头像">
+              <img src="assets/img/portrait-sticker.webp" width="820" height="965" alt="帅大谦" fetchpriority="high" draggable="false" />
+            </button>
+            <div class="bubble" aria-live="polite" role="status">
+              <svg viewBox="0 0 118 90" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M100 62c14-8 19-27 9-40C93-1 36-5 14 15-10 37 6 75 72 72l24 13-3-19Z" fill="#fff" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <span id="mascotBubble">Hi!</span>
+            </div>
+            <a class="signature" href="about.html" aria-label="关于李诚谦"><span id="signature">Li Chengqian</span>
+              <svg viewBox="0 0 100 65" aria-hidden="true">
+                <path d="M5 56C86 58 75 21 56 29S59 74 93 7m-17 5L94 5l1 19" stroke="currentColor" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <img class="star" src="assets/img/star.svg" width="108" height="107" alt="" />
+          </div>
+        </section>
+        <nav id="cards" class="cards" aria-label="探索栏目"></nav>
+        <section class="journey" aria-labelledby="journey-title">
+          <div class="section-head">
+            <h2 id="journey-title">我的足迹 <span class="hand">Journey</span></h2>
+            <a class="link-more" href="about.html">关于我 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="timeline" data-timeline></div>
+        </section>
+      </main>
+      <footer data-footer></footer>
     </div>
-
-      <section class="hero">
-        <div class="hero__copy" id="hero"></div>
-      </section>
-
-      <section class="timeline" data-timeline aria-label="教育背景"></section>
-    </div>
-
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-    <script src="assets/js/content.js"></script>
-    <script src="assets/js/app.js"></script>
+    <div id="toast" role="status"></div>
   </body>
 </html>

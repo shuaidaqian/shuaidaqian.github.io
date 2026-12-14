@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 107" stroke-linejoin="round" stroke-linecap="round">
+ <defs><path id="star" d="M44 33C50 23 61 3 67 9c5 6 4 23 6 30 30 7 39 11 4 28-3 16 0 38-12 29L46 78C23 91 7 99 24 61-3 36 2 34 44 33Z"/></defs>
+ <use href="#star" fill="white" stroke="white" stroke-width="12"/>
+ <use href="#star" fill="#ffdb50" stroke="#22201f" stroke-width="4"/>
+ <g transform="rotate(15 51 53)" stroke="#22201f" stroke-width="4.4" fill="none">
+ <path d="M44 48v5m16-5v5m-17 6q10 12 18-1"/>
+ </g>
+</svg>

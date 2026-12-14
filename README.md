@@ -1,206 +1,49 @@
-# 帅大谦 · 李诚谦 — 个人网站
+# 帅大谦 · 李诚谦
 
-一个「片场感」的个人网站：纸白 + 墨黑 + 发丝线，一屏一场。
-先是一段可拖拽的**圆形画廊开场**（液体「进入片场」按钮，回访自动跳过），
-再到 4 张模块卡、跑马灯，以及一张会歪头、会说话的贴纸人像。
+个人主页与项目档案。使用原生 HTML、CSS 和 JavaScript，字体和插画都随站点提供。GitHub Pages 可以直接托管仓库根目录，无需安装依赖或执行构建。
 
-内容依据 **李诚谦 2026 版简历**：北京邮电大学通信工程硕士（2027 届），
-Agent 工程 / 大模型应用方向，两段实习（快手、神州数码）。
+![桌面首屏](docs/preview/paper-cover.jpg)
 
-- 纯静态：HTML + CSS + 原生 JS，**无构建、无依赖**。
-- 内容集中：所有文案、项目、文章、时间线都在 `assets/js/content.js`。
-- 素材自制：封面为本地 SVG；首页是照片贴纸（抠图 + 白色模切边）；关于页使用旧照片（灰度 + 网点处理）；
-  字体只自托管 Anton + IBM Plex Mono（OFL）。
-
-![首页](docs/preview/home-desktop.png)
-
----
-
-## 四个模块
-
-| 模块 | 页面 | 放什么 |
-| --- | --- | --- |
-| 01 实习与项目 | `work.html` | 两段实习 + 五个项目入口（详情在 `project.html`，完整档案在 `projects.html`） |
-| 02 学校与科研 | `research.html` | 一作论文、发明专利、RL4EQ 与课程训练 |
-| 03 关于我 | `about.html` | 简介、教育、技能、荣誉、**文章**（`writing.html` / `article.html`） |
-| 04 兴趣爱好 | `hobbies.html` | 摄影、音乐、阅读、跑步 + 影像墙占位 |
-
----
-
-## 目录
-
-```
-shuaidaqian-site/
-├── index.html              首页（片场入口 + 4 张模块卡）
-├── work.html               实习与项目（实习 + 项目列表）
-├── research.html           学校与科研（论文 / 专利 / 科研项目）
-├── about.html              关于我（人像 + 简介 + 技能 + 荣誉 + 文章 + 时间线）
-├── hobbies.html            兴趣爱好（+ 影像墙占位）
-├── writing.html            博客与文章（列表 + 草稿）
-├── article.html            文章详情模板（?id=first-blog）
-├── projects.html           全部项目档案（筛选 + 悬停预览）
-├── project.html            项目详情模板（?id=kwai / data-agent / medix / grpo / rl4eq）
-├── notes.html              旧「笔记」→ 自动跳转到 writing.html
-├── 404.html                GitHub Pages 404
-├── release.json            版本检查（不一致时提示刷新）
-├── assets/
-│   ├── css/site.css        设计系统与全部样式
-│   ├── js/content.js       ★ 唯一内容源
-│   ├── js/app.js           渲染 + 交互（开场 / 各模块 / 文章 / 统计）
-│   ├── fonts/              Anton、IBM Plex Mono（OFL）
-│   └── img/                封面 SVG、portrait-sticker.webp、avatar.png、logos/、wechat-qr.svg
-├── tools/gen-covers.mjs    SVG 封面生成器（可改可重跑）
-└── docs/
-    ├── REVERSE-ENGINEERING.md   参考站 xuyimin.com/studio 的逆向分析
-    ├── GAP-ANALYSIS.md          REA 能力对照与待办
-    ├── preview/                 截图
-    └── source/                  原图归档（旧头像、人像抠图、旧卡通）
-```
-
----
+[桌面完整页面](docs/preview/paper-home.jpg) · [手机完整页面](docs/preview/paper-mobile.jpg) · [插画素材与生成提示词](docs/illustrations.md)
 
 ## 本地预览
 
-Chrome 在 `file://` 下会拦截本地字体，建议用本地服务器看准确效果：
+在仓库根目录运行以下命令，然后打开 [本地预览](http://127.0.0.1:8174/)。
 
 ```powershell
-cd D:\Code_Program\shuaidaqian-site
-python -m http.server 8123
-# 打开 http://127.0.0.1:8123
+python -m http.server 8174 --bind 127.0.0.1
 ```
 
-（当前会话已经起好一个：<http://127.0.0.1:8123>，不需要时结束对应 python 进程即可。）
+## 页面
 
----
-
-## 内容：只改 content.js
-
-| 区块 | 内容 |
+| 页面 | 内容 |
 | --- | --- |
-| `meta` | 帅大谦 / 李诚谦、英文名、身份、邮箱、手机、GitHub、城市 |
-| `hero` | 首页那句「你好，这里是 / 帅大谦 / 在信号与语言之间做 AI」与两个按钮 |
-| `marquee` | 片头条滚动的词（`I AM LI CHENGQIAN · SIGNAL · LANGUAGE · AGENT · SYSTEM`） |
-| `cards` | 4 张模块卡：实习与项目 / 学校与科研 / 关于我 / 兴趣爱好 |
-| `education` / `educationDates` | 南邮本科（2019.9—2023.6）→ 北邮硕士（2024.9—2027.6） |
-| `experience` | 快手（2026.07—10）、神州数码（2026.03—05），在 `work.html` 渲染 |
-| `researchHighlights` | 论文 / 专利两张高亮卡 |
-| `hobbies` | 摄影 / 音乐 / 阅读 / 跑步（默认文案，建议换成你的真实版本） |
-| `articles` | 文章：`first-blog` 为已发布存档，另有 3 条草稿 / 计划 |
-| `filters` / `projects` | 项目筛选与 5 个项目（KWAI PICKER、DATA AGENT、MEDIX、GRPO、RL4EQ） |
-| `about` | 简介、在做的事、技能栈、荣誉 |
+| `index.html` | 点击头像换气泡，点击英文签名进入关于页。四张插画分别通向项目、科研、文章和生活。时间线上的学校可以打开教育详情，实习单位可以跳到对应经历。 |
+| `work.html` | 快手和神州数码两段实习及五个项目 |
+| `projects.html`、`project.html?id=kwai` | 分类筛选、桌面悬停预览、项目正文和下一个项目 |
+| `research.html` | 学校、院系、论文、专利、RL4EQ 与课程 |
+| `writing.html`、`article.html?id=first-blog` | 博客列表、草稿状态和正文。旧地址 `notes.html` 自动跳转。 |
+| `hobbies.html` | 摄影、音乐、阅读、跑步和影像墙说明 |
+| `about.html` | 个人照片、教育、技能、荣誉、文章与联系入口 |
+| `404.html` | 带返回首页链接的错误页，使用根目录资源路径 |
 
-### 内容来源与待确认
+## 内容维护
 
-- 教育、实习、项目指标、荣誉均来自简历，已按简历原文压缩。
-- **手机号 13813912754 已按你的选择公开**（联系面板 + 关于页底部）。不想公开时删掉 `meta.phone` 与 `contact.phone` 即可。
-- 微信 / 小红书 / 抖音 / X 还没有提供，按钮显示「待补充」。
-- 兴趣爱好四条是示例文案（`hobbies`），请换成你真实的版本。
-- 文章：旧的 Hexo 博客里 `第一次博客尝试` 已迁移；另外三条是写作计划。
-- 简历 PDF 还没放上站；需要的话把 PDF 放到 `assets/` 并加一个下载按钮。
+主要数据集中在 [content.js](assets/js/content.js)，各栏目开头的导语在对应 HTML 中。共用交互见 [app.js](assets/js/app.js)，样式见 [site.css](assets/css/site.css)。
 
----
+- `meta` 保存名字、简介、邮箱、电话、GitHub 和版本号。更改首页标题或分享信息时，同时检查 `index.html` 里的元数据和结构化信息。
+- `hero` 和 `mascot.phrases` 控制首页问候、署名、学校说明与点击头像时说的话。首页的图像是 `assets/img/portrait-sticker.webp`，关于页的图像是 `assets/img/avatar.png`。
+- `nav` 保存导航地址。首页 `cards` 用同一个栏目 ID 匹配链接与插画。
+- `education` 按时间正序排列。`experience` 按时间倒序排列，`project` 字段与对应的 `projects[].id` 一致。保留旧项目 ID 可以让已有链接继续工作。
+- `articles` 中的 `body` 是正文段落数组。数组为空时，列表只展示写作计划或草稿。首篇博客已收录，其余三篇仍待完成。
+- `hobbies` 中的四条文字沿用旧版示例，影像墙尚无个人作品。后续可直接替换为真实内容。
+- 联系面板沿用原站公开的电话、邮箱和 GitHub。`socials` 中标记为 `placeholder` 的条目不显示。要恢复微信入口，先更换二维码，再去掉占位标记。其他平台也需先配置有效网址。
+- 每次发布时让 `meta.version` 和 [release.json](release.json) 一致。首页检测到版本不同时会提示刷新。
+- 本地记录最近 80 条交互事件，默认的 `analytics.endpoint` 为空，不向外部服务上报。
 
-## 文章模块
+## 资源和交互
 
-`writing.html` 是列表，`article.html?id=...` 是正文模板；数据在 `content.js` 的 `articles`：
-
-```js
-{ id: "first-blog", date: "2020.02.21", status: "已发布", title, excerpt, body: ["段落", ...] }
-```
-
-- `body` 非空的条目在列表里可点开；
-- `body: []` 的条目显示为「草稿 / 计划中」，不可点；
-- 换文章只改这个数组，不要动页面。
-
----
-
-## 换图
-
-**首页形象**：`assets/img/portrait-sticker.webp`（照片抠图 + 白色模切边；歪头跟随鼠标、点击换气泡）。
-**关于页照片**：`assets/img/avatar.png`（灰度 + 网点处理由 CSS 完成）。
-**社交分享图**：`assets/img/portrait-card.webp`（`og:image`）。
-
-换图时保持文件名即可；贴纸人像由 `docs/source/portrait-cutout.png` 生成，保持透明背景。
-
-**封面**：
-
-```powershell
-node tools/gen-covers.mjs
-```
-
-编辑 `tools/gen-covers.mjs` 里对应函数即可换图形，重新生成到 `assets/img/covers/`。
-也可以直接换成自己的图片：改 `content.js` 里的 `cover` 路径。
-
----
-
-## 部署到 GitHub Pages
-
-> 旧站是 2020 年的 Hexo 博客；替换前先备份分支。
-
-### 方式一：替换 `shuaidaqian.github.io` 仓库（推荐）
-
-```powershell
-git clone https://github.com/shuaidaqian/shuaidaqian.github.io.git
-cd shuaidaqian.github.io
-
-git checkout -b hexo-backup
-git push origin hexo-backup
-git checkout main
-
-Get-ChildItem -Force | Where-Object { $_.Name -ne ".git" } | Remove-Item -Recurse -Force
-Copy-Item "D:\Code_Program\shuaidaqian-site\*" . -Recurse -Force
-
-git add -A
-git commit -m "feat: personal site v2 (4 modules + writing)"
-git push origin main
-```
-
-1–2 分钟后 <https://shuaidaqian.github.io/> 更新。
-
-### 方式二：放到子路径 `/studio/`（保留现有仓库）
-
-把整个目录复制到旧仓库的 `studio/`，访问 `https://shuaidaqian.github.io/studio/`。
-`404.html` 里的 `/assets/...` 是绝对路径，需要改成相对路径。
-
----
-
-## 说明与限制
-
-- **字体**：Anton、IBM Plex Mono 均为 SIL OFL，可随站分发；中文走系统字体。
-- **双语**：目前只有中文，英文只作为版式元素。需要英文版时把 `content.js` 拆成 `zh/en` 两套字典。
-- **浏览器**：近两年的 Chrome / Edge / Safari / Firefox；低版本会降级（无毛玻璃/聚光，但内容可读）。
-- **无障碍**：卡片是链接且带 `aria-label`，导航有 `aria-current`，动效尊重 `prefers-reduced-motion`。
-- **移动端**：≤860px 改为自然滚动；模块卡 2 列；导航只留首页 + 联系我。
-- **转场**：点击站内链接时黑色双面板合拢后跳转；首屏不再有遮罩，避免闪烁。
-
----
-
-## 这一版新增
-
-- **模块重构**：从 6 张碎片卡收成 4 个模块（实习与项目 / 学校与科研 / 关于我 / 兴趣爱好），卡片横向铺满；顶部菜单只留「首页 + 联系我」。
-- **校徽 / 院徽**：已抠成透明底；首页时间线在**右下半幅**（左半是文字），每所学校在各自起点（2019.9 / 2024.9）成组放「校徽 + 院徽」，学校名 / 学历在下面；灰色时间段删除，日期只留在轴上。
-- **联系 / 找到我**：首页并排两条胶囊，悬停哪个展开哪个（移出后收起）；手机 / QQ 邮箱是文本，点击复制；找到我里是 GitHub / 微信 / 抖音 / 小红书图标，GitHub 直接跳转，其余点开二维码（当前是占位图，放在 `assets/img/qr/`，之后替换成你的）。
-- **开场场景**：4 张卡片的圆形转盘（可拖拽、自动旋转）；`进入片场` 是带 canvas 液体波的按钮；本地记录 `seen_before`，回访者直接进场，联系面板里有「重看开场」。
-- **联系轨道**：联系面板拆成「联系我 / 找到我」两条可展开轨道，补了 GitHub、微信（二维码占位）、小红书、抖音、X；微信可点开二维码浮层。
-- **博客与文章**：`第一次博客尝试` 收进 `writing.html` + `article.html`，并保留三条技术写作计划。
-- **访客记忆与统计**：`localStorage` 记录 visitor id、seen_before 和最近 80 条事件；`release.json` 版本不一致时提示刷新。
-- **细节**：图片骨架屏、切页/隐藏时暂停动画、教育时间线点开抽屉、自定义光标拖尾、右键/拖拽保护提示、Person JSON-LD。
-- **未做（下一批）**：PDF 阅读器、设计作品横向画廊、摄影影像墙——需要作品 PDF、设计稿与照片。
-
-## 截图
-
-| | |
-| --- | --- |
-| ![开场](docs/preview/entry.png) | ![贴纸人像](docs/preview/mascot-bubble.png) |
-| ![开场](docs/preview/entry.png) | ![贴纸人像](docs/preview/mascot-bubble.png) |
-| ![联系我](docs/preview/home-hover.png) | ![找到我](docs/preview/home-social.png) |
-| ![二维码](docs/preview/home-qr.png) | ![实习与项目](docs/preview/work.png) |
-| ![学校与科研](docs/preview/research.png) | ![兴趣爱好](docs/preview/hobbies.png) |
-| ![文章](docs/preview/writing.png) | ![文章详情](docs/preview/article.png) |
-| ![关于](docs/preview/about.png) | ![联系轨道](docs/preview/contact-rails.png) |
-| ![教育抽屉](docs/preview/drawer.png) | ![全部项目](docs/preview/projects.png) |
-| ![项目详情](docs/preview/project-detail.png) | ![片头条聚光](docs/preview/ticker-hover.png) |
-| ![卡片翻面](docs/preview/card-hover.png) | ![移动端开场](docs/preview/mobile-entry.png) |
-| ![移动端首页](docs/preview/mobile-home.png) | ![加载器](docs/preview/loader.png) |
-参考站的设计拆解见 [`docs/REVERSE-ENGINEERING.md`](docs/REVERSE-ENGINEERING.md)。
-参考站：<https://www.xuyimin.com/studio>（仅借鉴结构语法，未复制其图片、文字或代码）。
+- 中文标题使用 Noto Sans SC Black 子集，英文手写体为 Caveat，时间和编号使用 IBM Plex Mono。未收录的中文字符由系统字体显示。
+- 插画为一张带透明通道的 WebP 图集。项目详情仍使用原有 SVG 封面。如需重新生成，可编辑并运行 `node tools/gen-covers.mjs`。
+- 小屏会折叠主导航，手机首页的卡片按两列展示。键盘可操作导航、筛选和弹窗，Esc 可关闭弹窗。系统选择减少动态效果时停止装饰动画。
+- `docs/preview/paper-*.jpg` 是新版截图，其他截图和旧版分析文档仅作历史参考。
